@@ -22020,5 +22020,31 @@
     },
     "toll520": 4.9,
     "incidents": 172
+  },
+  {
+    "timestamp": 1796340916156,
+    "morning": {
+      "sr520Time": 35,
+      "sr520Delay": 8,
+      "sr520SpeedMph": 20,
+      "i90Time": 42,
+      "i90Delay": 2,
+      "i90SpeedMph": 25
+    },
+    "evening": {
+      "sr520Time": 33,
+      "sr520Delay": 4,
+      "sr520SpeedMph": 20,
+      "i90Time": 45,
+      "i90Delay": 1,
+      "i90SpeedMph": 23
+    },
+    "weather": {
+      "temp": 46,
+      "rain": 0,
+      "code": 3
+    },
+    "toll520": 4.9,
+    "incidents": 176
   }
 ]
