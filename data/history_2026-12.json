@@ -209350,5 +209350,31 @@
     },
     "toll520": 4.9,
     "incidents": 0
+  },
+  {
+    "timestamp": 1798590623451,
+    "morning": {
+      "sr520Time": 27,
+      "sr520Delay": 0,
+      "sr520SpeedMph": 26,
+      "i90Time": 28,
+      "i90Delay": 0,
+      "i90SpeedMph": 24
+    },
+    "evening": {
+      "sr520Time": 31,
+      "sr520Delay": 3,
+      "sr520SpeedMph": 21,
+      "i90Time": 45,
+      "i90Delay": 4,
+      "i90SpeedMph": 22
+    },
+    "weather": {
+      "temp": 45,
+      "rain": 0.012,
+      "code": 55
+    },
+    "toll520": 4.9,
+    "incidents": 0
   }
 ]
